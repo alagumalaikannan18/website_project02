@@ -1,0 +1,15 @@
+table, tr, th, td, caption{
+border: 1px solid #eee;
+font-family: 'Courier New', Courier, monospace;
+border-collapse: collapse;
+padding: 0.5rem;
+width:1000px;}
+textarea{
+    width: 300px;
+    height: 200px;
+}
+#form,fieldset,form,{
+    width: 300px;
+    height: 200px;
+   margin: 0px;
+}
